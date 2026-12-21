@@ -1,0 +1,2 @@
+CNTT1_AIDD_Session02_Lab_Vibe: https://github.com/nguyenvantoan-code/CNTT1_AIDD_Session02_Lab_Vibe
+CNTT1_AIDD_Session02_Lab_Review: https://github.com/nguyenvantoan-code/CNTT1_AIDD_Session02_Lab_Review
